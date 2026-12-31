@@ -1,0 +1,6 @@
+[Plugins]
+magiclampEnabled=true
+squashEnabled=false
+
+[Effect-magiclamp]
+AnimationDuration=400
